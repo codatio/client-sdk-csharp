@@ -45,7 +45,7 @@ namespace Codat.Platform
             Client = client ?? new CodatHttpClient();
             ServerUrl = "";
             ServerIndex = 0;
-            UserAgent = "codat-sdk/csharp 7.0.0 1.0.0 3.0.0 Codat.Platform";
+            UserAgent = "codat-sdk/csharp 7.0.1 1.0.0 3.0.0 Codat.Platform";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;

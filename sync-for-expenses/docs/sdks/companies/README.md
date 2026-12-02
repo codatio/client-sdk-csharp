@@ -33,6 +33,14 @@ For example, you can use the querying to filter companies tagged with a specific
 - Region: `region != uk`
 - Owning team and region: `region = uk && owningTeam = invoice-finance`
 
+## Link URLs
+
+Each company's `redirect` and each data connection's `linkUrl` are [Link URLs](https://docs.codat.io/auth-flow/authorize-hosted-link) your customers use to authorize access to their data.
+
+> **Change on 2 April 2027**
+>
+> From 2 April 2027, *List companies* only returns `redirect` and `linkUrl` when `includeLinkUrls` is `true`. If you use them, set `includeLinkUrls=true` now so nothing changes for you on that date. To get the Link URL for one company, use [Get company](https://docs.codat.io/sync-for-expenses-api#/operations/get-company).
+
 ### Example Usage: List of Companies
 
 <!-- UsageSnippet language="csharp" operationID="list-companies" method="get" path="/companies" example="List of Companies" -->
@@ -56,6 +64,26 @@ var res = await sdk.Companies.ListAsync(req);
 ### Example Usage: One company
 
 <!-- UsageSnippet language="csharp" operationID="list-companies" method="get" path="/companies" example="One company" -->
+```csharp
+using Codat.Sync.Expenses;
+using Codat.Sync.Expenses.Models.Components;
+using Codat.Sync.Expenses.Models.Requests;
+
+var sdk = new CodatSyncExpenses(authHeader: "Basic BASE_64_ENCODED(API_KEY)");
+
+ListCompaniesRequest req = new ListCompaniesRequest() {
+    Query = "id=e3334455-1aed-4e71-ab43-6bccf12092ee",
+    OrderBy = "-modifiedDate",
+    Tags = "region=uk && team=invoice-finance",
+};
+
+var res = await sdk.Companies.ListAsync(req);
+
+// handle response
+```
+### Example Usage: Without Link URLs
+
+<!-- UsageSnippet language="csharp" operationID="list-companies" method="get" path="/companies" example="Without Link URLs" -->
 ```csharp
 using Codat.Sync.Expenses;
 using Codat.Sync.Expenses.Models.Components;

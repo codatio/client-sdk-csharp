@@ -45,7 +45,7 @@ namespace Codat.Lending
             Client = client ?? new CodatHttpClient();
             ServerUrl = "";
             ServerIndex = 0;
-            UserAgent = "codat-sdk/csharp 11.0.0 1.0.0 3.0.0 Codat.Lending";
+            UserAgent = "codat-sdk/csharp 11.0.1 1.0.0 3.0.0 Codat.Lending";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;

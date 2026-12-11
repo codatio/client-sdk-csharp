@@ -313,3 +313,13 @@ Based on:
 - [csharp v11.0.0] lending
 ### Releases
 - [NuGet v11.0.0] https://www.nuget.org/packages/Codat.Lending/11.0.0 - lending
+
+## 2026-12-11 14:58:47
+### Changes
+Based on:
+- OpenAPI Doc 3.0.0 https://raw.githubusercontent.com/codatio/oas/main/yaml/Codat-Lending.yaml
+- codat sdk-codegen 37cd85e664ae449d6a9dfb93ce3faebe488aa035
+### Generated
+- [csharp v11.1.0] lending
+### Releases
+- [NuGet v11.1.0] https://www.nuget.org/packages/Codat.Lending/11.1.0 - lending

@@ -79,27 +79,6 @@ var res = await sdk.Sales.Products.ListAsync(req);
 
 // handle response
 ```
-### Example Usage: Lightspeed K Trial
-
-<!-- UsageSnippet language="csharp" operationID="list-commerce-products" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-products" example="Lightspeed K Trial" -->
-```csharp
-using Codat.Lending;
-using Codat.Lending.Models.Components;
-using Codat.Lending.Models.Requests;
-
-var sdk = new CodatLending(authHeader: "Basic BASE_64_ENCODED(API_KEY)");
-
-ListCommerceProductsRequest req = new ListCommerceProductsRequest() {
-    CompanyId = "8a210b68-6988-11ed-a1eb-0242ac120002",
-    ConnectionId = "2e9d2c44-f675-40ba-8049-353bfcb5e171",
-    Query = "id=e3334455-1aed-4e71-ab43-6bccf12092ee",
-    OrderBy = "-modifiedDate",
-};
-
-var res = await sdk.Sales.Products.ListAsync(req);
-
-// handle response
-```
 ### Example Usage: PrestaShop
 
 <!-- UsageSnippet language="csharp" operationID="list-commerce-products" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-products" example="PrestaShop" -->
@@ -297,26 +276,6 @@ var res = await sdk.Sales.Products.GetAsync(req);
 ### Example Usage: Clover
 
 <!-- UsageSnippet language="csharp" operationID="get-commerce-product" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-products/{productId}" example="Clover" -->
-```csharp
-using Codat.Lending;
-using Codat.Lending.Models.Components;
-using Codat.Lending.Models.Requests;
-
-var sdk = new CodatLending(authHeader: "Basic BASE_64_ENCODED(API_KEY)");
-
-GetCommerceProductRequest req = new GetCommerceProductRequest() {
-    CompanyId = "8a210b68-6988-11ed-a1eb-0242ac120002",
-    ConnectionId = "2e9d2c44-f675-40ba-8049-353bfcb5e171",
-    ProductId = "13d946f0-c5d5-42bc-b092-97ece17923ab",
-};
-
-var res = await sdk.Sales.Products.GetAsync(req);
-
-// handle response
-```
-### Example Usage: Lightspeed K Trial
-
-<!-- UsageSnippet language="csharp" operationID="get-commerce-product" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-products/{productId}" example="Lightspeed K Trial" -->
 ```csharp
 using Codat.Lending;
 using Codat.Lending.Models.Components;

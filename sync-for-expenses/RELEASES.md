@@ -231,3 +231,13 @@ Based on:
 - [csharp v8.0.0] sync-for-expenses
 ### Releases
 - [NuGet v8.0.0] https://www.nuget.org/packages/Codat.Sync.Expenses/8.0.0 - sync-for-expenses
+
+## 2026-12-11 14:58:17
+### Changes
+Based on:
+- OpenAPI Doc prealpha https://raw.githubusercontent.com/codatio/oas/main/yaml/Codat-Sync-Expenses.yaml
+- codat sdk-codegen 37cd85e664ae449d6a9dfb93ce3faebe488aa035
+### Generated
+- [csharp v8.1.0] sync-for-expenses
+### Releases
+- [NuGet v8.1.0] https://www.nuget.org/packages/Codat.Sync.Expenses/8.1.0 - sync-for-expenses

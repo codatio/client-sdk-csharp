@@ -229,3 +229,13 @@ Based on:
 - [csharp v11.0.0] sync-for-payables
 ### Releases
 - [NuGet v11.0.0] https://www.nuget.org/packages/Codat.Sync.Payables/11.0.0 - sync-for-payables
+
+## 2026-12-11 14:57:09
+### Changes
+Based on:
+- OpenAPI Doc 3.0.0 https://raw.githubusercontent.com/codatio/oas/main/yaml/Codat-Sync-Payables.yaml
+- codat sdk-codegen 37cd85e664ae449d6a9dfb93ce3faebe488aa035
+### Generated
+- [csharp v11.1.0] sync-for-payables
+### Releases
+- [NuGet v11.1.0] https://www.nuget.org/packages/Codat.Sync.Payables/11.1.0 - sync-for-payables

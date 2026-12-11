@@ -47,7 +47,15 @@ namespace Codat.Sync.Payables
         /// For example, you can use the querying to filter companies tagged with a specific foreign key, region, or owning team: <br/>
         /// - Foreign key: `uid = {yourCustomerId}`<br/>
         /// - Region: `region != uk`<br/>
-        /// - Owning team and region: `region = uk &amp;&amp; owningTeam = invoice-finance`
+        /// - Owning team and region: `region = uk &amp;&amp; owningTeam = invoice-finance`<br/>
+        /// <br/>
+        /// ## Link URLs<br/>
+        /// <br/>
+        /// Each company's `redirect` and each data connection's `linkUrl` are <a href="https://docs.codat.io/auth-flow/authorize-hosted-link">Link URLs</a> your customers use to authorize access to their data.<br/>
+        /// <br/>
+        /// &gt; **Change on 2 April 2027**<br/>
+        /// &gt;<br/>
+        /// &gt; From 2 April 2027, *List companies* only returns `redirect` and `linkUrl` when `includeLinkUrls` is `true`. If you use them, set `includeLinkUrls=true` now so nothing changes for you on that date. To get the Link URL for one company, use <a href="https://docs.codat.io/sync-for-payables-api#/operations/get-company">Get company</a>.
         /// </remarks>
         /// <param name="request">A <see cref="ListCompaniesRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -198,7 +206,15 @@ namespace Codat.Sync.Payables
         /// For example, you can use the querying to filter companies tagged with a specific foreign key, region, or owning team: <br/>
         /// - Foreign key: `uid = {yourCustomerId}`<br/>
         /// - Region: `region != uk`<br/>
-        /// - Owning team and region: `region = uk &amp;&amp; owningTeam = invoice-finance`
+        /// - Owning team and region: `region = uk &amp;&amp; owningTeam = invoice-finance`<br/>
+        /// <br/>
+        /// ## Link URLs<br/>
+        /// <br/>
+        /// Each company's `redirect` and each data connection's `linkUrl` are <a href="https://docs.codat.io/auth-flow/authorize-hosted-link">Link URLs</a> your customers use to authorize access to their data.<br/>
+        /// <br/>
+        /// &gt; **Change on 2 April 2027**<br/>
+        /// &gt;<br/>
+        /// &gt; From 2 April 2027, *List companies* only returns `redirect` and `linkUrl` when `includeLinkUrls` is `true`. If you use them, set `includeLinkUrls=true` now so nothing changes for you on that date. To get the Link URL for one company, use <a href="https://docs.codat.io/sync-for-payables-api#/operations/get-company">Get company</a>.
         /// </remarks>
         /// <param name="request">A <see cref="ListCompaniesRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>

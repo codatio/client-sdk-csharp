@@ -45,7 +45,7 @@ namespace Codat.Sync.Expenses
             Client = client ?? new CodatHttpClient();
             ServerUrl = "";
             ServerIndex = 0;
-            UserAgent = "codat-sdk/csharp 8.0.0 1.0.0 prealpha Codat.Sync.Expenses";
+            UserAgent = "codat-sdk/csharp 8.0.1 1.0.0 prealpha Codat.Sync.Expenses";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;

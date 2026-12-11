@@ -70,21 +70,23 @@ namespace Codat.Sync.Expenses
         /// <a href="https://docs.codat.io/sync-for-expenses-api#/schemas/UpdateExpenseRequest">Expense transactions</a> represent transactions made with a company debit or credit card. <br/>
         /// <br/>
         /// ### Supported integrations<br/>
-        /// The following integrations are supported for the <a href="https://docs.codat.io/expenses/sync-process/expense-transactions#transaction-types">Payment</a> transaction `type` only: <br/>
-        /// | Integration           | Supported |<br/>
-        /// |-----------------------|-----------|<br/>
-        /// | FreeAgent             | Yes       |<br/>
-        /// | QuickBooks Desktop    | Yes       |<br/>
-        /// | QuickBooks Online     | Yes       |<br/>
-        /// | Oracle NetSuite       | Yes       |<br/>
-        /// | Sage Intacct          | Yes       |<br/>
-        /// | Xero                  | Yes       |<br/>
-        /// | Zoho Books            | Yes       |<br/>
+        /// The following integrations are supported for each <a href="https://docs.codat.io/expenses/sync-process/expense-transactions#transaction-types">transaction</a> `type`. The `Reward` and `Chargeback` transaction types are not supported for any integration.<br/>
+        /// <br/>
+        /// | Integration           | Payment | Refund |<br/>
+        /// |-----------------------|---------|--------|<br/>
+        /// | FreeAgent             | Yes     | No     |<br/>
+        /// | QuickBooks Desktop    | Yes     | Yes    |<br/>
+        /// | QuickBooks Online     | Yes     | Yes    |<br/>
+        /// | Oracle NetSuite       | Yes     | No     |<br/>
+        /// | Sage Intacct          | Yes     | No     |<br/>
+        /// | Xero                  | Yes     | No     |<br/>
+        /// | Zoho Books            | Yes     | No     |<br/>
         /// <br/>
         /// #### Integration-specific behavior<br/>
         /// <br/>
         /// | Integration           | Specifics |<br/>
         /// |-----------------------|-----------|<br/>
+        /// | QuickBooks Desktop    | `Refund` updates are supported for credit card accounts only. |<br/>
         /// | Sage Intacct          | To sync **debit card expenses**, map the debit card to a Credit Card with the account type set to `Debit`.|
         /// </remarks>
         /// <param name="request">A <see cref="UpdateExpenseTransactionRequest"/> parameter.</param>
@@ -335,21 +337,23 @@ namespace Codat.Sync.Expenses
         /// <a href="https://docs.codat.io/sync-for-expenses-api#/schemas/UpdateExpenseRequest">Expense transactions</a> represent transactions made with a company debit or credit card. <br/>
         /// <br/>
         /// ### Supported integrations<br/>
-        /// The following integrations are supported for the <a href="https://docs.codat.io/expenses/sync-process/expense-transactions#transaction-types">Payment</a> transaction `type` only: <br/>
-        /// | Integration           | Supported |<br/>
-        /// |-----------------------|-----------|<br/>
-        /// | FreeAgent             | Yes       |<br/>
-        /// | QuickBooks Desktop    | Yes       |<br/>
-        /// | QuickBooks Online     | Yes       |<br/>
-        /// | Oracle NetSuite       | Yes       |<br/>
-        /// | Sage Intacct          | Yes       |<br/>
-        /// | Xero                  | Yes       |<br/>
-        /// | Zoho Books            | Yes       |<br/>
+        /// The following integrations are supported for each <a href="https://docs.codat.io/expenses/sync-process/expense-transactions#transaction-types">transaction</a> `type`. The `Reward` and `Chargeback` transaction types are not supported for any integration.<br/>
+        /// <br/>
+        /// | Integration           | Payment | Refund |<br/>
+        /// |-----------------------|---------|--------|<br/>
+        /// | FreeAgent             | Yes     | No     |<br/>
+        /// | QuickBooks Desktop    | Yes     | Yes    |<br/>
+        /// | QuickBooks Online     | Yes     | Yes    |<br/>
+        /// | Oracle NetSuite       | Yes     | No     |<br/>
+        /// | Sage Intacct          | Yes     | No     |<br/>
+        /// | Xero                  | Yes     | No     |<br/>
+        /// | Zoho Books            | Yes     | No     |<br/>
         /// <br/>
         /// #### Integration-specific behavior<br/>
         /// <br/>
         /// | Integration           | Specifics |<br/>
         /// |-----------------------|-----------|<br/>
+        /// | QuickBooks Desktop    | `Refund` updates are supported for credit card accounts only. |<br/>
         /// | Sage Intacct          | To sync **debit card expenses**, map the debit card to a Credit Card with the account type set to `Debit`.|
         /// </remarks>
         /// <param name="request">A <see cref="UpdateExpenseTransactionRequest"/> parameter.</param>

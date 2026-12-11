@@ -24,8 +24,6 @@ namespace Codat.Lending.Models.Components
         EnhancedFinancials,
         [JsonProperty("enhancedInvoices")]
         EnhancedInvoices,
-        [JsonProperty("enhancedCashFlow")]
-        EnhancedCashFlow,
     }
 
     public static class ExcelReportTypesExtension

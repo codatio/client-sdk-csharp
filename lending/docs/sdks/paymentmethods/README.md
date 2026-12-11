@@ -79,27 +79,6 @@ var res = await sdk.Sales.PaymentMethods.ListAsync(req);
 
 // handle response
 ```
-### Example Usage: Lightspeed K Trial
-
-<!-- UsageSnippet language="csharp" operationID="list-commerce-payment-methods" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-paymentMethods" example="Lightspeed K Trial" -->
-```csharp
-using Codat.Lending;
-using Codat.Lending.Models.Components;
-using Codat.Lending.Models.Requests;
-
-var sdk = new CodatLending(authHeader: "Basic BASE_64_ENCODED(API_KEY)");
-
-ListCommercePaymentMethodsRequest req = new ListCommercePaymentMethodsRequest() {
-    CompanyId = "8a210b68-6988-11ed-a1eb-0242ac120002",
-    ConnectionId = "2e9d2c44-f675-40ba-8049-353bfcb5e171",
-    Query = "id=e3334455-1aed-4e71-ab43-6bccf12092ee",
-    OrderBy = "-modifiedDate",
-};
-
-var res = await sdk.Sales.PaymentMethods.ListAsync(req);
-
-// handle response
-```
 ### Example Usage: Mollie
 
 <!-- UsageSnippet language="csharp" operationID="list-commerce-payment-methods" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-paymentMethods" example="Mollie" -->
@@ -255,26 +234,6 @@ var res = await sdk.Sales.PaymentMethods.GetAsync(req);
 ### Example Usage: Clover
 
 <!-- UsageSnippet language="csharp" operationID="get-commerce-payment-method" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-paymentMethods/{paymentMethodId}" example="Clover" -->
-```csharp
-using Codat.Lending;
-using Codat.Lending.Models.Components;
-using Codat.Lending.Models.Requests;
-
-var sdk = new CodatLending(authHeader: "Basic BASE_64_ENCODED(API_KEY)");
-
-GetCommercePaymentMethodRequest req = new GetCommercePaymentMethodRequest() {
-    CompanyId = "8a210b68-6988-11ed-a1eb-0242ac120002",
-    ConnectionId = "2e9d2c44-f675-40ba-8049-353bfcb5e171",
-    PaymentMethodId = "13d946f0-c5d5-42bc-b092-97ece17923ab",
-};
-
-var res = await sdk.Sales.PaymentMethods.GetAsync(req);
-
-// handle response
-```
-### Example Usage: Lightspeed K Trial
-
-<!-- UsageSnippet language="csharp" operationID="get-commerce-payment-method" method="get" path="/companies/{companyId}/connections/{connectionId}/data/commerce-paymentMethods/{paymentMethodId}" example="Lightspeed K Trial" -->
 ```csharp
 using Codat.Lending;
 using Codat.Lending.Models.Components;

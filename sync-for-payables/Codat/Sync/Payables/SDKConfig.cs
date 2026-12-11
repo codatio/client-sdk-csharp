@@ -45,7 +45,7 @@ namespace Codat.Sync.Payables
             Client = client ?? new CodatHttpClient();
             ServerUrl = "";
             ServerIndex = 0;
-            UserAgent = "codat-sdk/csharp 11.0.0 1.0.0 3.0.0 Codat.Sync.Payables";
+            UserAgent = "codat-sdk/csharp 11.1.0 1.0.0 3.0.0 Codat.Sync.Payables";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;

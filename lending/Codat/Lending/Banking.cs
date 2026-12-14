@@ -16,8 +16,6 @@ namespace Codat.Lending
 
     public interface IBanking
     {
-        public ICategorizedStatement CategorizedStatement { get; }
-
         public IAccountBalances AccountBalances { get; }
 
         public ICodatLendingBankingAccounts Accounts { get; }
@@ -34,12 +32,6 @@ namespace Codat.Lending
         /// <see cref="SDKConfig"/>
         /// </summary>
         public SDKConfig SDKConfiguration { get; private set; }
-
-        /// <summary>
-        /// CategorizedStatement SubSDK.
-        /// <see cref="ICategorizedStatement"/>
-        /// </summary>
-        public ICategorizedStatement CategorizedStatement { get; private set; }
 
         /// <summary>
         /// AccountBalances SubSDK.
@@ -68,7 +60,6 @@ namespace Codat.Lending
         public Banking(SDKConfig config)
         {
             SDKConfiguration = config;
-            CategorizedStatement = new CategorizedStatement(SDKConfiguration);
             AccountBalances = new AccountBalances(SDKConfiguration);
             Accounts = new CodatLendingBankingAccounts(SDKConfiguration);
             Transactions = new CodatLendingTransactions(SDKConfiguration);

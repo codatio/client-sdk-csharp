@@ -69,8 +69,6 @@ namespace Codat.Lending
 
         public IFinancialStatements FinancialStatements { get; }
 
-        public IBanking Banking { get; }
-
         public IAccountsReceivable AccountsReceivable { get; }
 
         /// <summary>
@@ -98,6 +96,8 @@ namespace Codat.Lending
         /// Access bank transactions from an accounting software.
         /// </summary>
         public IAccountingBankData AccountingBankData { get; }
+
+        public IBanking Banking { get; }
 
         /// <summary>
         /// Endpoints to manage uploaded files.
@@ -173,10 +173,6 @@ namespace Codat.Lending
         /// </summary>
         public IFinancialStatements FinancialStatements { get; private set; }
         /// <summary>
-        /// The Banking sub-SDK.
-        /// </summary>
-        public IBanking Banking { get; private set; }
-        /// <summary>
         /// The AccountsReceivable sub-SDK.
         /// </summary>
         public IAccountsReceivable AccountsReceivable { get; private set; }
@@ -208,6 +204,10 @@ namespace Codat.Lending
         /// The AccountingBankData sub-SDK.
         /// </summary>
         public IAccountingBankData AccountingBankData { get; private set; }
+        /// <summary>
+        /// The Banking sub-SDK.
+        /// </summary>
+        public IBanking Banking { get; private set; }
         /// <summary>
         /// The FileUpload sub-SDK.
         /// </summary>
@@ -244,8 +244,6 @@ namespace Codat.Lending
 
             FinancialStatements = new FinancialStatements(SDKConfiguration);
 
-            Banking = new Banking(SDKConfiguration);
-
             AccountsReceivable = new AccountsReceivable(SDKConfiguration);
 
             Liabilities = new Liabilities(SDKConfiguration);
@@ -261,6 +259,8 @@ namespace Codat.Lending
             CompanyInfo = new CompanyInfo(SDKConfiguration);
 
             AccountingBankData = new AccountingBankData(SDKConfiguration);
+
+            Banking = new Banking(SDKConfiguration);
 
             FileUpload = new FileUpload(SDKConfiguration);
 
@@ -343,8 +343,6 @@ namespace Codat.Lending
 
             FinancialStatements = new FinancialStatements(SDKConfiguration);
 
-            Banking = new Banking(SDKConfiguration);
-
             AccountsReceivable = new AccountsReceivable(SDKConfiguration);
 
             Liabilities = new Liabilities(SDKConfiguration);
@@ -360,6 +358,8 @@ namespace Codat.Lending
             CompanyInfo = new CompanyInfo(SDKConfiguration);
 
             AccountingBankData = new AccountingBankData(SDKConfiguration);
+
+            Banking = new Banking(SDKConfiguration);
 
             FileUpload = new FileUpload(SDKConfiguration);
 

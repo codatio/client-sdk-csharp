@@ -174,10 +174,6 @@ var res = await sdk.Companies.ListAsync(req);
 * [List](docs/sdks/codatlendingbankingaccounts/README.md#list) - List accounts
 * [Get](docs/sdks/codatlendingbankingaccounts/README.md#get) - Get account
 
-### [Banking.CategorizedStatement](docs/sdks/categorizedstatement/README.md)
-
-* [Get](docs/sdks/categorizedstatement/README.md#get) - Get categorized bank statement
-
 ### [Banking.TransactionCategories](docs/sdks/transactioncategories/README.md)
 
 * [List](docs/sdks/transactioncategories/README.md#list) - List transaction categories

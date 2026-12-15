@@ -12,6 +12,7 @@ namespace Codat.Sync.Payables.Models.Components
     using Codat.Sync.Payables.Models.Components;
     using Codat.Sync.Payables.Utils;
     using Newtonsoft.Json;
+    using System;
     using System.Collections.Generic;
 
     /// <summary>
@@ -69,6 +70,12 @@ namespace Codat.Sync.Payables.Models.Components
         /// </summary>
         [JsonProperty("linkUrl")]
         public string LinkUrl { get; set; } = default!;
+
+        /// <summary>
+        /// The UTC date and time when the `linkUrl` stops working. Absent when the URL does not expire.
+        /// </summary>
+        [JsonProperty("linkUrlExpiryUtc")]
+        public DateTime? LinkUrlExpiryUtc { get; set; }
 
         /// <summary>
         /// The current authorization status of the data connection.

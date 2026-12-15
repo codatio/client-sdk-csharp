@@ -247,3 +247,13 @@ Based on:
 - [csharp v7.0.0] platform
 ### Releases
 - [NuGet v7.0.0] https://www.nuget.org/packages/Codat.Platform/7.0.0 - platform
+
+## 2026-12-11 14:57:41
+### Changes
+Based on:
+- OpenAPI Doc 3.0.0 https://raw.githubusercontent.com/codatio/oas/main/yaml/Codat-Platform.yaml
+- codat sdk-codegen 37cd85e664ae449d6a9dfb93ce3faebe488aa035
+### Generated
+- [csharp v7.1.0] platform
+### Releases
+- [NuGet v7.1.0] https://www.nuget.org/packages/Codat.Platform/7.1.0 - platform

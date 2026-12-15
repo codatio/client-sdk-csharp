@@ -42,5 +42,11 @@ namespace Codat.Sync.Expenses.Models.Requests
         /// </summary>
         [CodatMetadata("queryParam:style=form,explode=true,name=tags")]
         public string? Tags { get; set; }
+
+        /// <summary>
+        /// Set to `true` to return each company's `redirect` <a href="https://docs.codat.io/auth-flow/authorize-hosted-link">Link URL</a> and each data connection's `linkUrl`. From 2 April 2027, these fields are left out unless this is `true`.
+        /// </summary>
+        [CodatMetadata("queryParam:style=form,explode=true,name=includeLinkUrls")]
+        public bool? IncludeLinkUrls { get; set; } = false;
     }
 }

@@ -279,3 +279,13 @@ Based on:
 - [csharp v9.0.0] bank-feeds
 ### Releases
 - [NuGet v9.0.0] https://www.nuget.org/packages/Codat.BankFeeds/9.0.0 - bank-feeds
+
+## 2026-12-11 14:56:53
+### Changes
+Based on:
+- OpenAPI Doc 3.0.0 https://raw.githubusercontent.com/codatio/oas/main/yaml/Codat-Bank-Feeds.yaml
+- codat sdk-codegen 37cd85e664ae449d6a9dfb93ce3faebe488aa035
+### Generated
+- [csharp v9.1.0] bank-feeds
+### Releases
+- [NuGet v9.1.0] https://www.nuget.org/packages/Codat.BankFeeds/9.1.0 - bank-feeds

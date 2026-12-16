@@ -313,3 +313,17 @@ Based on:
 - [csharp v11.0.0] lending
 ### Releases
 - [NuGet v11.0.0] https://www.nuget.org/packages/Codat.Lending/11.0.0 - lending
+
+## 2026-12-14 15:19:37
+### Changes
+Based on:
+- OpenAPI Doc 3.0.0 https://raw.githubusercontent.com/codatio/oas/main/yaml/Codat-Lending.yaml
+- codat sdk-codegen 37cd85e664ae449d6a9dfb93ce3faebe488aa035
+### Breaking changes
+- Removed `Banking.CategorizedStatement` (`ICategorizedStatement`) with `GetCategorizedBankStatementRequest`/`Response`, and the types only it used: `Accounts`, `DataSource`, `EnhancedCashFlowItem` and `EnhancedCashFlowTransactions`. Also removed `ExcelReportTypes.EnhancedCashFlow`. The enhanced cash flow endpoint behind them was retired in October 2026, so calls to it already fail.
+### New
+- `RedirectExpiryUtc` on companies and `LinkUrlExpiryUtc` on data connections: optional UTC date-times for when the Link URL stops working. Absent when the URL does not expire.
+### Generated
+- [csharp v12.0.0] lending
+### Releases
+- [NuGet v12.0.0] https://www.nuget.org/packages/Codat.Lending/12.0.0 - lending

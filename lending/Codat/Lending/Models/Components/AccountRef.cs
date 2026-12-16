@@ -13,18 +13,18 @@ namespace Codat.Lending.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// An account reference containing the account id and name.
+    /// Data types that reference an account, for example bill and invoice line items, use an accountRef that includes the ID and name of the linked account.
     /// </summary>
     public class AccountRef
     {
         /// <summary>
-        /// The id of the account.
+        /// 'id' from the Accounts data type.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }
 
         /// <summary>
-        /// The name of the account.
+        /// 'name' from the Accounts data type.
         /// </summary>
         [JsonProperty("name")]
         public string? Name { get; set; }

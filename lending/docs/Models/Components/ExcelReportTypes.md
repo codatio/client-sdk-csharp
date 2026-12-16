@@ -18,4 +18,3 @@ var value = ExcelReportTypes.Audit;
 | `Audit`              | audit                |
 | `EnhancedFinancials` | enhancedFinancials   |
 | `EnhancedInvoices`   | enhancedInvoices     |
-| `EnhancedCashFlow`   | enhancedCashFlow     |
